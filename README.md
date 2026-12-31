@@ -2,6 +2,8 @@
 
 A minimal, Spotlight-style browser extension to search and switch open tabs across windows and close duplicate tabs.
 
+![Tab Spotlight screenshot](screenshot.png)
+
 ## Features
 
 - **Cross-window tab switcher:** Fuzzy search across tab titles and URLs with highlighted matches. Selecting a tab focuses both the tab and its window.
