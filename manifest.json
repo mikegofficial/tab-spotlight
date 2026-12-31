@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Spotlight",
+  "version": "1.0.0",
+  "description": "Quickly search and switch open tabs across windows, or close duplicate tabs with Alt+Shift+K.",
+  "permissions": ["tabs"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Spotlight (Alt+Shift+K)",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+K",
+        "mac": "Command+Shift+K"
+      },
+      "description": "Open Tab Spotlight"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tab-spotlight@local.extension",
+      "strict_min_version": "109.0"
+    }
+  }
+}
