@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tab Spotlight</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup" role="application" aria-label="Tab Spotlight">
+    <div class="search-bar">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="m20 20-3.5-3.5"></path>
+      </svg>
+      <input
+        id="searchInput"
+        class="search-input"
+        type="text"
+        placeholder="Search open tabs…"
+        aria-label="Search open tabs"
+        autocomplete="off"
+        spellcheck="false"
+        autofocus
+      />
+      <button
+        id="shortcutHint"
+        class="shortcut-hint"
+        type="button"
+        title="Click to customize shortcut in Chrome"
+      >Alt+Shift+K</button>
+    </div>
+
+    <div id="tabList" class="tab-list" role="listbox" aria-label="Open tabs"></div>
+
+    <div id="actionsMenu" class="actions-menu" role="menu" aria-label="Actions">
+      <button class="menu-item" type="button" role="menuitem" data-action="close-dups-all">
+        <span class="menu-item-left">Close duplicate tabs (all windows)</span>
+        <span id="dupAllCount" class="menu-count">0</span>
+      </button>
+      <button class="menu-item" type="button" role="menuitem" data-action="close-dups-window">
+        <span class="menu-item-left">Close duplicate tabs (current window)</span>
+        <span id="dupWinCount" class="menu-count">0</span>
+      </button>
+      <div class="menu-sep" role="separator"></div>
+      <button class="menu-item" type="button" role="menuitem" data-action="close-highlighted">
+        <span class="menu-item-left">Close highlighted tab</span>
+      </button>
+      <button class="menu-item" type="button" role="menuitem" data-action="copy-url">
+        <span class="menu-item-left">Copy URL</span>
+      </button>
+      <button class="menu-item" type="button" role="menuitem" data-action="toggle-mute">
+        <span class="menu-item-left" id="muteLabel">Mute / Unmute tab</span>
+      </button>
+    </div>
+
+    <div class="footer">
+      <div class="footer-left">
+        <span id="tabCount">0 tabs</span>
+      </div>
+      <div class="footer-right">
+        <span class="kbd-pair"><kbd class="kbd">↵</kbd> switch</span>
+        <button id="actionsBtn" class="actions-btn" type="button" aria-haspopup="menu" aria-expanded="false">
+          Actions <kbd class="kbd">Tab</kbd>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
