@@ -38,3 +38,7 @@ You can customize the shortcut anytime:
 1. Open `about:debugging#/runtime/this-firefox`.
 2. Click **Load Temporary Add-on…** and select `manifest.json` from this folder.
    *(Note: Permanent installs in release Firefox require signing via AMO; the manifest already includes `browser_specific_settings.gecko.id`.)*
+
+---
+
+Made with ❤️ using Gemini Helium in Antigravity
