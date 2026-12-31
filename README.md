@@ -41,4 +41,4 @@ You can customize the shortcut anytime:
 
 ---
 
-<p align="center">Made with ❤️ using Gemini Helium in Antigravity</p>
+<p align="center">Made with ❤️ using Google Antigravity and Gemini Helium</p>
